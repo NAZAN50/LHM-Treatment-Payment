@@ -1,0 +1,10 @@
+# compiled output
+out/
+bin/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.DS_Store
